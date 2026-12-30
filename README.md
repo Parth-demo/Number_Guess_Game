@@ -36,10 +36,10 @@ How to Play
    - Think Lower! — the secret number is less than your guess.
 7. Guess correctly before your attempts run out to win.
   
-Game Rules
-Mode - Easy / Hard 
-a- Easy - 1–50	(Numbers Range)  with  3 attempts
-b- Hard - 1–100	(Numbers Range)  with  5 attempts
+Game Rules:
+- Modes : Easy / Hard
+   - Easy Mode - 3 attempts for 1-50 numbers range
+   - Hard Mode - 5 attempts for 1-100 numbers range
 
 The secret number is randomly selected at the start of each game.
 
